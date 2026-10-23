@@ -5,7 +5,7 @@
 </a>
 
 I'm a <br>
-• 💻<em> Software & Acoustic Engineer</em> <br>
+• 💻<em> Software & Computer Engineer</em> <br>
 • 🎛️<em> Audio Programmer</em> <br>
 • 🎬<em> Audio Post-Production Specialist</em> <br>
 • 🎶<em> Sound Designer & Composer</em> <br>
@@ -80,23 +80,24 @@ I'm a <br>
 ###
 My technical background is built on versatility and a strong academic foundation. Throughout my entire studies, I have tackled a diverse range of software and artistic projects, navigating different languages and architectures.
 
-[![My Skills](https://skillicons.dev/icons?i=c,cs,cpp,java,js,html,css,nodejs,python,matlab,flutter,processing,linux,github)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=c,cpp,java,js,html,css,python,matlab,flutter,processing,github)](https://skillicons.dev)
 
 [![Machine & Deep Learning](https://img.shields.io/badge/Machine%20&%20Deep%20Learning-%23006299?logoColor=white)]()
 [![Web & Mobile Development](https://img.shields.io/badge/Web%20&%20Mobile%20Development-%23006299?logoColor=white)]()
 
 [![Acoustics & Psychoacoustics](https://img.shields.io/badge/Acoustics%20%26%20Psychoacoustics-%23EE4B2B?logoColor=white)]()
+[![Audio Programming](https://img.shields.io/badge/Audio%20Programming-%23EE4B2B?logoColor=white)]()
 [![Computer Graphics](https://img.shields.io/badge/Computer%20Graphics-%23EE4B2B?logoColor=white)]()
 [![Computer Music](https://img.shields.io/badge/Computer%20Music-%23EE4B2B?logoColor=white)]()
 [![Creative Programming](https://img.shields.io/badge/Creative%20Programming%20and%20Computing-%23EE4B2B?logoColor=white)]()
-[![Multimodal Technologies](https://img.shields.io/badge/Multimodal%20Technologies-%23EE4B2B?logoColor=white)]()
+[![Information Theory](https://img.shields.io/badge/Information%20Theory-%23EE4B2B?logoColor=white)]()
 [![Signal Processing](https://img.shields.io/badge/Signal%20Processing-%23EE4B2B?logoColor=white)]()
 [![Vibration Analysis and Vibroacoustics](https://img.shields.io/badge/Vibration%20Analysis%20and%20Vibroacoustics-%23EE4B2B?logoColor=white)]()
 
-[![Audio Programming](https://img.shields.io/badge/Audio%20Programming-%23FFCE1B?logoColor=white)]()
 [![Audio/Video Post-Production](https://img.shields.io/badge/Audio%2FVideo%20Post--Production-%23FFCE1B?logoColor=white)]()
 [![Composition & Orchestration](https://img.shields.io/badge/Composition%20%26%20Orchestration-%23FFCE1B?logoColor=white)]()
 [![Foley & ADR](https://img.shields.io/badge/Foley%20%26%20ADR-%23FFCE1B?logoColor=white)]()
+[![MIDI](https://img.shields.io/badge/MIDI-%23FFCE1B?logoColor=white)]()
 [![Music Production](https://img.shields.io/badge/Music%20Production-%23FFCE1B?logoColor=white)]()
 [![Plugin Development](https://img.shields.io/badge/Plugin%20Development-%23FFCE1B?logoColor=white)]()
 [![Reaper](https://img.shields.io/badge/REAPER-%23FFCE1B?logoColor=white)]()
@@ -107,7 +108,7 @@ My technical background is built on versatility and a strong academic foundation
 
 ### Employer?
 > [!IMPORTANT]  
-> <a href="https://drive.google.com/file/d/1uXrqzvua3xDDIMFZQXi4Iyd9TbMw4dc0/view?usp=sharing" download>Download my resume</a>
+> <a href="https://drive.google.com/file/d/1IsUtGG7dvQBww3_n76DdsDHQYz_ProLz/view?usp=sharing" download>Download my resume</a>
 
 ---
 <div align="center">
