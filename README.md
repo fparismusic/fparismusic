@@ -106,10 +106,10 @@ My technical background is built on versatility and a strong academic foundation
 
 <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>I love connecting with different people</b> so if you want to say <b>hi, I'll be happy to meet you more!</b> :)</em>
 
-### Employer?
+<!-- ### Employer?
 > [!IMPORTANT]  
 > <a href="https://drive.google.com/file/d/1IsUtGG7dvQBww3_n76DdsDHQYz_ProLz/view?usp=sharing" download>Download my resume</a>
-
+-->
 ---
 <div align="center">
   <table>
